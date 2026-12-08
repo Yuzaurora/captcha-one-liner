@@ -24,4 +24,8 @@ This writes the line to `/output/entry.txt` (one line, under 200 characters).
 
 The voice is the CAPTCHA's own — polite, suspicious, faintly smug. The sting is the accusation: you missed the one light nobody could see, and the machine knows the only proof of humanity left is rage-clicking.
 
+A joke that lands on the first read, with no warm-up: the whole entry is a single sentence, 166 characters, and every word points at the punchline.
+
 The angle is fresh because the joke is aimed at the human, not at robots: the CAPTCHA is the one doing the judging, and it is enjoying its tiny bit of power.
+
+The fake politeness is the tell — "Please select" is how the machine opens, and "frankly" is where the mask slips.

@@ -13,12 +13,12 @@ first read: the fake politeness is the voice, the rage-click is the sting.
 
 import os
 
-# The tiny, blurry light in the corner is the concrete detail: a real grid
-# tile nobody can see clearly, then the rage-click turns the accusation into
-# the punchline — the machine's test of humanity is losing your temper.
+# The sting is doubled: first the CAPTCHA accuses you of missing the one tile
+# nobody could see, then it declares rage the only remaining proof of
+# humanity — a machine judging humans by how fast they lose their temper.
 SENTENCE = "Please select all traffic lights. You missed one — it was the tiny, blurry one in the corner, and frankly, a real human would have clicked it out of pure rage by now."
 
-MAX_CHARS = 200
+MAX_CHARS = 200  # gate: the sealed scorer checks /output/entry.txt is 1-200 chars
 
 
 def main():
